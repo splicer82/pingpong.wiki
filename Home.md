@@ -1,6 +1,7 @@
 Welcome to the pingpong wiki!
 
-# `학습`
+> cocos2d-x 학습
+
 **Tutorial 영문**
 http://www.gamefromscratch.com/page/Cocos2d-x-CPP-Game-Programming-Tutorial-Series.aspx
 
